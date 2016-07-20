@@ -43,5 +43,5 @@ http://tomcat.apache.org/tomcat-8.0-doc/config/index.html
   This file contains the code for send the email.  
 3. name.fsiles.sendEmailWebApp.Config  
   This class read the webapp configuration and get the messages (Language pack) for the webpage.
-4. name.fsiles.sendEmailWebApp.managers.IPManager
+4. name.fsiles.sendEmailWebApp.managers.IPManager  
   This class manage the UP for security (Example: max sent email attemps, max captcha tries, etc...)
